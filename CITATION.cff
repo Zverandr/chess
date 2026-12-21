@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Если вы ссылаетесь на этот проект, используйте приведённые ниже данные."
+title: "Шахматы — браузерная игра (10 уровней сложности)"
+abstract: "Одностраничная шахматная игра на чистом HTML/CSS/JavaScript: 10 уровней сложности, выбор стороны, отмена хода, подсказка, переворот доски, звук. Без внешних зависимостей."
+type: software
+authors:
+  - name: "Zverandr"
+    alias: "Zverandr"
+    website: "https://github.com/Zverandr"
+version: "1.0.0"
+date-released: "2026-12-21"
+repository-code: "https://github.com/Zverandr/chess"
+keywords:
+  - "chess"
+  - "game"
+  - "javascript"
+  - "html"
+  - "browser-game"
